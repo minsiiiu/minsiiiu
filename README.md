@@ -4,6 +4,7 @@
 
 | 프로젝트 | 구현과 평가 |
 | --- | --- |
+| [VT Alarm ReviewDesk](https://github.com/minsiiiu/vt-alarm-reviewdesk) | ICU 심실빈맥 경보 추가 검토 후보 정책, SQLite 기록 보호, 합성 데모와 테스트 |
 | [TouchFree](https://github.com/minsiiiu/nd3Year1stSmst_DSG_and_PJT_multi_hand_recognition) | RGB 손금·NIR 정맥 Dual-Stream ResNet18, ElasticFace, open-set 평가, Gradio |
 | [Smart Health Glove](https://github.com/minsiiiu/nd2Year2ndSmst_DSG_and_PJT_smart-health-glove) | ESP32·FreeRTOS 기반 PPG/IMU 처리와 Firebase Firestore 전송 |
 | [BALANCIT](https://github.com/minsiiiu/nd2Year1stSmst_DSG_and_PJT_balanceit-project) | C#·WPF로 음식과 섭취 기록을 관리하는 Realtime Database 앱 |
